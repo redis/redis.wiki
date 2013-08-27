@@ -21,3 +21,5 @@ Welcome to the redis wiki!
 "ProtocolSpecification":http://code.google.com/p/redis/wiki/ProtocolSpecification
 
 "the pit of Redis":http://www.slideshare.net/tangfl/redis-9371197
+
+[Redis Windows packages](https://github.com/rgl/redis/downloads)
