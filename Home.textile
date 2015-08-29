@@ -13,9 +13,9 @@ Welcome to the redis wiki!
 
 "节约内存：Instagram的Redis实践":http://blog.nosqlfan.com/html/3379.html
 
-"Redis tutorial, April 2010":http://simonwillison.net/static/2010/redis-tutorial/
+"Redis tutorial":":http://www.remeorealty.com/page/homes-sale-costa-mesa-ca-costa-mesa-real-estate April 2010":http://simonwillison.net/static/2010/redis-tutorial/
 
-"rediscookbook":http://rediscookbook.org/
+"rediscookbook":http://rediscookbook.org/ 
 
 
 "ProtocolSpecification":http://code.google.com/p/redis/wiki/ProtocolSpecification
